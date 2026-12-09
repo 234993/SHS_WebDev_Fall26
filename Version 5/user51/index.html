@@ -72,6 +72,8 @@
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
         }
+        .table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-bg-type: rgba(34, 128, 155, .14); }
+        .list-group i { width: 1.6em; color: #156076; }
     </style>
 
 </head>
@@ -97,6 +99,30 @@
         <main id="main" tabindex="-1" aria-labelledby="main-heading">
             <h2 id="main-heading" tabindex="0">Responsive web design examples</h2>
             <p>Bootstrap uses a 12-column grid to arrange content. These examples show equal, unequal, and flexible columns that adapt to different screen sizes.</p>
+            <section class="container px-0" aria-label="Bootstrap activity">
+                <div class="row g-4">
+                    <div class="col-md-4"><h3>Media library</h3>
+                        <div class="list-group">
+                            <a class="list-group-item list-group-item-action" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i>Home</a>
+                            <a class="list-group-item list-group-item-action" href="https://commons.wikimedia.org/"><i class="fa-solid fa-camera" aria-hidden="true"></i>Pictures <span class="badge rounded-pill bg-secondary float-end">145</span></a>
+                            <a class="list-group-item list-group-item-action" href="https://www.spotify.com/"><i class="fa-solid fa-music" aria-hidden="true"></i>Music <span class="badge rounded-pill bg-secondary float-end">50</span></a>
+                            <a class="list-group-item list-group-item-action" href="https://www.youtube.com/"><i class="fa-solid fa-film" aria-hidden="true"></i>Videos <span class="badge rounded-pill bg-secondary float-end">8</span></a>
+                        </div>
+                    </div>
+                    <div class="col-md-4"><h3>Track guide</h3>
+                        <div class="list-group">
+                            <a class="list-group-item list-group-item-action" href="https://en.wikipedia.org/wiki/Racing_flags"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i>Racing flags</a>
+                            <a class="list-group-item list-group-item-action" href="https://en.wikipedia.org/wiki/List_of_Formula_One_circuits"><i class="fa-solid fa-road" aria-hidden="true"></i>Race circuits</a>
+                            <a class="list-group-item list-group-item-action" href="https://en.wikipedia.org/wiki/Pit_stop"><i class="fa-solid fa-wrench" aria-hidden="true"></i>Pit stops</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4"><h3>Practice sessions</h3>
+                        <table class="table table-striped"><thead><tr><th scope="col">Session</th><th scope="col">Start</th></tr></thead>
+                        <tbody><tr><td>Warm-up</td><td>9:00 AM</td></tr><tr><td>Qualifying</td><td>10:15 AM</td></tr><tr><td>Final race</td><td>1:30 PM</td></tr></tbody></table>
+                        <a class="btn btn-success btn-lg" href="form.html">Form Page</a>
+                    </div>
+                </div>
+            </section>
             <!---------Three Column Layouts------------------------------------>
             <section class="container mt-3" id="grid-examples" aria-labelledby="grid-heading">
                 <h3 id="grid-heading" tabindex="0">Bootstrap column layouts</h3>
