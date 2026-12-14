@@ -29,7 +29,8 @@
     <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
 
     <!-- CSS -->
-     .hidden {
+    <style>
+        .hidden {
     display: none;
 }
 
@@ -59,6 +60,7 @@ a.skip-main:focus,a.skip-main:active {
     font-size: 1.2em;
     z-index: 999;
 }
+    </style>
     <!-- Bootstrap -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
     <!-- Font Awesome -->
@@ -93,13 +95,15 @@ a.skip-main:focus,a.skip-main:active {
         }
     </style>
 
+    </head>
+
     <body>
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
         <nav class="navbar navbar-expand-md navbar-dark bg-dark">
             <div class="container-fluid">
                 <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
