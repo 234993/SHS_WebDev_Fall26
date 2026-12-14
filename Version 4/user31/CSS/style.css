@@ -92,3 +92,30 @@ h1, h2, h3, h4, h5, h6{
     font-family: Arial, sans-serif;
     box-sizing: border-box;
 }
+#knowledge > * {
+    border: 3px red solid;
+}
+p + * {
+    background-color: #FFFF00;
+}
+div li::marker {
+	div li::marker {
+    content: "😜 ";
+}
+    color: red;
+}
+@import url(rainbow.css);
+td:hover li:hover {
+    background-color: black;
+}
+a:hover {
+    color: red;
+}
+
+input:focus {
+    background-color: yellow;
+}
+
+li:first-child {
+    font-weight: bold;
+}
