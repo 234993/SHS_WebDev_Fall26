@@ -3,7 +3,7 @@
 <html lang="en">
 
 <head>
-    <title>Bootstrap Navbar</title>
+    <title>My Web Development Website</title>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +13,7 @@
     <meta name="keywords" content="Web Development, Bootstrap, Hockey, Baseball, Music">
     <meta name="author" content="Student">
 
-    <!-- Bootstrap -->
+    <!-- Bootstrap 5.3.2 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
 
     <!-- Font Awesome -->
@@ -21,8 +21,17 @@
 
     <style>
 
+        body {
+            background-color: #f4f4f4;
+        }
+
         h1 {
             color: red;
+        }
+
+        h2 {
+            margin-top: 20px;
+            margin-bottom: 15px;
         }
 
         .table-striped > tbody > tr:nth-of-type(odd) > * {
@@ -40,6 +49,7 @@
         }
 
         /* Navbar Styling */
+
         .navbar {
             background-color: red;
             padding: 15px;
@@ -68,6 +78,7 @@
         }
 
         /* Dropdown Styling */
+
         .dropdown-menu {
             background-color: #222;
             border: 2px solid red;
@@ -89,10 +100,24 @@
         }
 
         /* Accessibility Focus */
+
         a:focus-visible,
         button:focus-visible {
             outline: 3px solid #0dcaf0;
             outline-offset: 3px;
+        }
+
+        /* Mobile Styling */
+
+        @media (max-width: 767px) {
+            .navbar .nav-link {
+                margin-left: 0;
+                padding: 10px;
+            }
+
+            .dropdown-menu {
+                border: none;
+            }
         }
 
     </style>
@@ -100,95 +125,131 @@
 
 <body>
 
-    <!-- Navbar -->
+    <!-- Accessible Responsive Navbar -->
+
     <nav class="navbar navbar-expand-md navbar-dark"
          aria-label="Main navigation">
 
         <div class="container-fluid">
 
-            <a href="index.html" class="navbar-brand"
+            <a href="index.html"
+               class="navbar-brand"
                aria-label="WebDev Home">
+
                 <i class="fa-solid fa-code" aria-hidden="true"></i>
                 WebDev
+
             </a>
 
             <!-- Mobile Menu Button -->
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#collapsibleNavbar"
-                aria-controls="collapsibleNavbar"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavbar"
+                    aria-controls="collapsibleNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
 
                 <span class="navbar-toggler-icon"></span>
+
             </button>
 
             <!-- Navigation Links -->
+
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
 
                 <ul class="navbar-nav ms-auto">
 
                     <li class="nav-item">
+
                         <a href="index.html"
                            class="nav-link active"
                            aria-current="page">
+
                             Home
+
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a href="aboutMe.html" class="nav-link">
+
                             About Me
+
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a href="music.html" class="nav-link">
+
                             Music
+
                         </a>
+
                     </li>
 
                     <!-- Dropdown Menu -->
+
                     <li class="nav-item dropdown">
 
-                        <a class="nav-link dropdown-toggle"
-                           href="#"
-                           id="navbarDropdown"
-                           role="button"
-                           data-bs-toggle="dropdown"
-                           aria-expanded="false">
+                        <button class="nav-link dropdown-toggle"
+                                id="navbarDropdown"
+                                type="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
                             More
-                        </a>
+
+                        </button>
 
                         <ul class="dropdown-menu dropdown-menu-end"
                             aria-labelledby="navbarDropdown">
 
                             <li>
+
                                 <a class="dropdown-item" href="form.html">
-                                    <i class="fa-solid fa-envelope"></i>
+
+                                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                                     Contact
+
                                 </a>
+
                             </li>
 
                             <li>
+
                                 <a class="dropdown-item" href="gallery.html">
-                                    <i class="fa-solid fa-images"></i>
+
+                                    <i class="fa-solid fa-images" aria-hidden="true"></i>
                                     Gallery
+
                                 </a>
+
                             </li>
 
                             <li>
+
                                 <hr class="dropdown-divider">
+
                             </li>
 
                             <li>
+
                                 <a class="dropdown-item"
                                    href="https://www.spotify.com/"
                                    target="_blank"
                                    rel="noopener noreferrer">
-                                    <i class="fa-solid fa-music"></i>
+
+                                    <i class="fa-solid fa-music" aria-hidden="true"></i>
                                     Spotify
+
                                 </a>
+
                             </li>
 
                         </ul>
@@ -198,10 +259,13 @@
                 </ul>
 
             </div>
+
         </div>
+
     </nav>
 
     <!-- Main Content -->
+
     <main class="container mt-4">
 
         <h1>Bootstrap 5.3</h1>
@@ -209,79 +273,111 @@
         <p>Learning how to use the Bootstrap framework.</p>
 
         <!-- Three Column Layouts -->
+
         <h2>Three Column Layouts</h2>
 
         <div class="row mb-3">
+
             <div class="col-md-6 bg-primary text-white p-3">6</div>
+
             <div class="col-md-6 bg-secondary text-white p-3">6</div>
+
         </div>
 
         <div class="row mb-3">
+
             <div class="col-md-4 bg-success text-white p-3">4</div>
+
             <div class="col-md-8 bg-warning p-3">8</div>
+
         </div>
 
         <div class="row mb-3">
+
             <div class="col-md-3 bg-danger text-white p-3">3</div>
+
             <div class="col-md-9 bg-info p-3">9</div>
+
         </div>
 
         <!-- Auto Layout -->
+
         <h2>Auto Layout Columns</h2>
 
         <div class="row mb-4">
+
             <div class="col bg-primary text-white p-3">Column 1</div>
+
             <div class="col bg-secondary text-white p-3">Column 2</div>
+
             <div class="col bg-success text-white p-3">Column 3</div>
+
         </div>
 
         <!-- Flexible Layout -->
+
         <h2>Flexible Layouts</h2>
 
         <div class="row mb-4">
+
             <div class="col-lg-4 bg-warning p-3">Column 1</div>
+
             <div class="col-lg-4 bg-info p-3">Column 2</div>
+
             <div class="col-lg-4 bg-danger text-white p-3">Column 3</div>
+
         </div>
 
         <!-- Striped Table -->
+
         <h2>Striped Table</h2>
 
-        <table class="table table-striped">
-            <thead>
-                <tr>
-                    <th scope="col">Row</th>
-                    <th scope="col">First Name</th>
-                    <th scope="col">Last Name</th>
-                    <th scope="col">Email</th>
-                </tr>
-            </thead>
+        <div class="table-responsive">
 
-            <tbody>
-                <tr>
-                    <td>1</td>
-                    <td>Clark</td>
-                    <td>Kent</td>
-                    <td>clarkkent@mail.com</td>
-                </tr>
+            <table class="table table-striped">
 
-                <tr>
-                    <td>2</td>
-                    <td>John</td>
-                    <td>Carter</td>
-                    <td>johncarter@mail.com</td>
-                </tr>
+                <thead>
 
-                <tr>
-                    <td>3</td>
-                    <td>Peter</td>
-                    <td>Parker</td>
-                    <td>peterparker@mail.com</td>
-                </tr>
-            </tbody>
-        </table>
+                    <tr>
+                        <th scope="col">Row</th>
+                        <th scope="col">First Name</th>
+                        <th scope="col">Last Name</th>
+                        <th scope="col">Email</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Clark</td>
+                        <td>Kent</td>
+                        <td>clarkkent@mail.com</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>John</td>
+                        <td>Carter</td>
+                        <td>johncarter@mail.com</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Peter</td>
+                        <td>Parker</td>
+                        <td>peterparker@mail.com</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
 
         <!-- List Group -->
+
         <h2>List Group</h2>
 
         <div class="list-group mb-4">
@@ -289,36 +385,48 @@
             <a href="index.html"
                class="list-group-item list-group-item-action active"
                aria-current="true">
+
                 <i class="fa fa-home" aria-hidden="true"></i>
                 Home
+
             </a>
 
             <a href="gallery.html"
                class="list-group-item list-group-item-action">
+
                 <i class="fa fa-camera" aria-hidden="true"></i>
                 Pictures
+
                 <span class="badge bg-secondary">145</span>
+
             </a>
 
             <a href="https://www.spotify.com/"
                target="_blank"
                rel="noopener noreferrer"
                class="list-group-item list-group-item-action">
+
                 <i class="fa fa-music" aria-hidden="true"></i>
                 Music
+
                 <span class="badge bg-secondary">50</span>
+
             </a>
 
-            <a href="#"
+            <a href="gallery.html"
                class="list-group-item list-group-item-action">
+
                 <i class="fa fa-film" aria-hidden="true"></i>
                 Videos
+
                 <span class="badge bg-secondary">8</span>
+
             </a>
 
         </div>
 
         <!-- My Favorite Sports -->
+
         <h2>My Favorite Sports</h2>
 
         <div class="list-group mb-4">
@@ -327,38 +435,48 @@
                target="_blank"
                rel="noopener noreferrer"
                class="list-group-item list-group-item-action">
+
                 <i class="fa-solid fa-hockey-puck" aria-hidden="true"></i>
                 Hockey
+
             </a>
 
             <a href="https://www.mlb.com/"
                target="_blank"
                rel="noopener noreferrer"
                class="list-group-item list-group-item-action">
+
                 <i class="fa-solid fa-baseball" aria-hidden="true"></i>
                 Baseball
+
             </a>
 
             <a href="https://www.nba.com/"
                target="_blank"
                rel="noopener noreferrer"
                class="list-group-item list-group-item-action">
+
                 <i class="fa-solid fa-basketball" aria-hidden="true"></i>
                 Basketball
+
             </a>
 
         </div>
 
         <!-- Buttons and Forms -->
+
         <h2>Buttons and Forms</h2>
 
         <a href="form.html" class="btn btn-success btn-lg">
+
             Form Page
+
         </a>
 
     </main>
 
     <!-- Footer -->
+
     <footer class="bg-danger text-white mt-5 pt-4 pb-3">
 
         <div class="container">
@@ -366,18 +484,22 @@
             <div class="row">
 
                 <div class="col-md-4 mb-3">
+
                     <h5>About My Website</h5>
 
                     <p>
                         Welcome to my website! This is where I share
                         my interests, favorite music, and information about me.
                     </p>
+
                 </div>
 
                 <div class="col-md-4 mb-3">
+
                     <h5>Quick Links</h5>
 
                     <ul class="list-unstyled">
+
                         <li>
                             <a href="index.html"
                                class="text-white text-decoration-none">
@@ -398,10 +520,13 @@
                                 Music
                             </a>
                         </li>
+
                     </ul>
+
                 </div>
 
                 <div class="col-md-4 mb-3">
+
                     <h5>Contact</h5>
 
                     <p>
@@ -415,6 +540,7 @@
                            aria-hidden="true"></i>
                         Minnesota, USA
                     </p>
+
                 </div>
 
             </div>
@@ -424,6 +550,7 @@
             <div class="text-center">
 
                 <p class="mb-0">
+
                     Follow Me:
 
                     <a href="https://www.instagram.com/"
@@ -439,15 +566,19 @@
                        class="text-white mx-2">
                         YouTube
                     </a>
+
                 </p>
 
             </div>
 
         </div>
+
     </footer>
 
     <!-- Bootstrap JavaScript -->
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>
