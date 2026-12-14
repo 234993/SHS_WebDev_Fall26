@@ -1,3 +1,4 @@
+@import url(rainbow.css);
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -99,7 +100,7 @@ p + * {
     background-color: #FFFF00;
 }
 div li::marker {
-	div li::marker {
+	#knowledge li::marker {
     content: "😜 ";
 }
     color: red;
@@ -117,5 +118,6 @@ input:focus {
 }
 
 li:first-child {
-    font-weight: bold;
+    color: blue;
 }
+
