@@ -84,10 +84,11 @@ a.skip-main:focus,a.skip-main:active {
     <body>
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-       <nav class="navbar navbar-expand-md navbar-dark bg-dark" tabindex="0">
+<nav class="navbar navbar-expand-md navbar-dark bg-dark" aria-label="Main navigation">
+
             <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <a href="http://shakonet.isd720.com" class="navbar-brand" aria-label="Web Development Home">WebDev</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar" aria-label="Toggle navigation" aria-expanded="false">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -101,7 +102,7 @@ a.skip-main:focus,a.skip-main:active {
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                               Examples
                             </a>
-                            <ul class="dropdown-menu"> 
+                            <ul class="dropdown-menu dropdown-menu-dark shadow"> 
                                 <li><a class="dropdown-item" href="#">Bootstrap</a></li>
                                 <li><a class="dropdown-item" href="#">HTML</a></li>
                                 <li>
