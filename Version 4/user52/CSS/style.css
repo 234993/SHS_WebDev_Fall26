@@ -218,11 +218,12 @@ h2 + p {
 }
 
 /* HOVER PSEUDO-CLASS */
-button:hover {
+.button:hover {
     background-color: #222222;
     color: white;
     transform: scale(1.08);
 }
+
 
 /* OTHER PSEUDO-CLASSES */
 button:active {
@@ -238,4 +239,166 @@ a:visited {
 }
 body {
     font-family: 'Poppins', sans-serif;
+}
+
+/* =====================================
+   PART V: BOOTSTRAP NAVBAR STYLING
+===================================== */
+
+/* Main Navigation Bar */
+.navbar {
+    padding: 12px 20px;
+}
+
+/* Navbar Brand */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Navigation Links */
+.navbar .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+/* Navigation Hover Effect */
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus {
+    color: white;
+    background-color: #495057;
+    border-radius: 5px;
+}
+
+/* Active Navigation Link */
+.navbar .navbar-nav .nav-link.active {
+    color: white;
+    font-weight: bold;
+}
+
+/* =====================================
+   DROPDOWN MENU STYLING
+===================================== */
+
+.navbar .dropdown-menu {
+    background-color: #343a40;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+/* Dropdown Links */
+.navbar .dropdown-item {
+    color: white;
+    padding: 10px 15px;
+}
+
+/* Dropdown Hover and Focus */
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Dropdown Divider */
+.navbar .dropdown-divider {
+    border-color: #777777;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE NAVBAR
+===================================== */
+
+@media (max-width: 767px) {
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .navbar-nav {
+        padding-top: 10px;
+    }
+
+    .navbar .dropdown-menu {
+        margin-left: 10px;
+    }
+
+}
+/* UNIVERSAL STYLING */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BUTTONS */
+.button {
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+/* BUTTON COLORS */
+.red {
+    background-color: #e63946;
+}
+
+.blue {
+    background-color: #277da1;
+}
+
+.purple {
+    background-color: #7209b7;
+}
+
+.green {
+    background-color: #2a9d8f;
+}
+
+.orange {
+    background-color: #f77f00;
+}
+
+.pink {
+    background-color: #ff4d8d;
+}
+
+.black {
+    background-color: #222222;
+}
+
+.gold {
+    background-color: #d4a017;
+}
+
+/* BUTTON HOVER */
+.button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/* BUTTON SUBCLASSES */
+.button-largeRadius {
+    border-radius: 30px;
+}
+
+.button-smallRadius {
+    border-radius: 2px;
+}
+
+.button-shadow {
+    box-shadow: 4px 4px 8px gray;
+}
+
+.button-outline {
+    background-color: white;
+    color: #2a9d8f;
+    border: 3px solid #2a9d8f;
 }
