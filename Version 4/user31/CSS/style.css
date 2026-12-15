@@ -105,8 +105,7 @@ div li::marker {
 }
     color: red;
 }
-@import url(rainbow.css);
-td:hover li:hover {
+#rainbow td:hover {
     background-color: black;
 }
 a:hover {
@@ -119,5 +118,16 @@ input:focus {
 
 li:first-child {
     color: blue;
+}
+a:hover {
+    color: red;
+}
+
+a:visited {
+    color: purple;
+}
+
+input:focus {
+    background-color: lightyellow;
 }
 
