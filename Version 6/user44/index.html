@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        .flipper {
+        position: relative;
+        transition: 0.6s;
+        transform-style: preserve-3d;
+        }
+
+        .front, .back {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 250px;
+        height: 250px;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        backface-visibility: hidden;
+        }
+        .front {
+        z-index: 2;
+        }
+        .back {
+        transform: rotateY(180deg);
+        }
+        .container:active .flipper {
+        transform: rotateY(180deg);
+        }
+    </style>
+    <nav>
+        <nav class="navbar navbar-expand-md navbar-green bg-light">
+            <div class="container-fluid">
+                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav me-auto">
+        <div class="container-fluid">
+            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">Levels</a>
+            <ul class="dropdown-menu show">
+                <li><a class="dropdown-item" href="#">Level 1</a></li>
+                <li><a class="dropdown-item" href="#">Level 2</a></li>
+                <li><a class="dropdown-item" href="#">Level 3</a></li>
+            </ul>
+        </div>
+    </nav>
+    <head>
+        <h1> Hello Fellows!</h1>
+    </head>
+    <body>         
+        <div id="gallery"></div>
+            <div class="container">
+                <div class="flipper">
+                    <div class="front"> 
+                    <p class="caption">Click Me</p>
+                    </div>
+                    <div class="back">
+                        <a>
+                            <p class="caption">Clicked!</p>
+                        </a>
+                    </div>
+                </div> 
+            </div>
+        </div>
+    </body>
+</html>
