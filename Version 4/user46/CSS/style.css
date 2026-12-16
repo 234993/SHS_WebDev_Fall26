@@ -1,4 +1,4 @@
-.button {
+.button { @import url(rainbow.css);
 	background-color: #4CAF50;
 	border: none;
 	color: white;
@@ -88,4 +88,16 @@ h1, h2, h3, h4, h5, h6{
 /* Universal selector */
 * {
     box-sizing: border-box;
+} #knowledge > * {
+    border: 3px red solid;
+}
+p + * {
+    background-color: #FFFF00;
+}
+#knowledge > li::marker {
+    color: red;
+    content: "😜 ";
+}
+td:hover li:hover {
+  background-color: black;
 }
