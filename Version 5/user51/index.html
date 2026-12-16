@@ -7,13 +7,13 @@
 
 <head>
     <!-- SEO: a specific title describes this page in tabs and search results. -->
-    <title>Bootstrap Menu and Layout Examples | Lucas Tippie</title>
+    <title>Bootstrap Layout Examples | Lucas Tippie</title>
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Explore Lucas Tippie’s responsive Bootstrap menu, grid layouts, and keyboard accessibility examples for SHS Web Development Version 5.">
+    <meta name="description" content="Explore Lucas Tippie’s Bootstrap grid examples, semantic HTML, and keyboard accessibility features for SHS Web Development Version 5.">
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -70,19 +70,6 @@
         .track-nav .nav-link:hover, .track-nav .nav-link:focus-visible { color: #d5fd72; }
         .track-nav .nav-link.active { color: #d5fd72; text-decoration: underline; }
         .track-nav .btn { background: #d5fd72; color: #122528; font-weight: 700; }
-        .track-nav .dropdown-menu {
-            --bs-dropdown-bg: #173234;
-            --bs-dropdown-color: #fff;
-            --bs-dropdown-link-color: #fff;
-            --bs-dropdown-link-hover-bg: #d5fd72;
-            --bs-dropdown-link-hover-color: #122528;
-            --bs-dropdown-link-active-bg: #d5fd72;
-            --bs-dropdown-link-active-color: #122528;
-            --bs-dropdown-item-padding-y: .625rem;
-            border-top: 3px solid #d5fd72;
-            box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .18);
-        }
-        .track-nav .dropdown-item:focus-visible { outline: 2px solid #122528; outline-offset: -4px; }
         header { background: #cfe2ff; padding: 2rem; }
         h1 { font-size: 2rem; }
         h2 { font-size: 1.6rem; }
@@ -120,16 +107,8 @@
                 <div class="collapse navbar-collapse" id="site-menu">
                     <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
                         <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
-                        <li class="nav-item dropdown">
-                            <button id="examples-toggle" type="button" class="nav-link dropdown-toggle"
-                                    data-bs-toggle="dropdown" aria-expanded="false" aria-controls="examples-menu">
-                                Page sections
-                            </button>
-                            <ul id="examples-menu" class="dropdown-menu dropdown-menu-md-end" aria-labelledby="examples-toggle">
-                                <li><a class="dropdown-item" href="#grid-examples">Bootstrap grid examples</a></li>
-                                <li><a class="dropdown-item" href="#accessibility">Keyboard accessibility</a></li>
-                            </ul>
-                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#grid-examples">Grid examples</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#accessibility">Accessibility</a></li>
                         <li class="nav-item"><a class="btn rounded-pill px-3" href="form.html">Practice form</a></li>
                     </ul>
                 </div>
