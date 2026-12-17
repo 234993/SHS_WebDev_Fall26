@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html>
+    <head>
+        <title>Home</title>
+    </head>
     <style>
         .flipper {
         position: relative;
         transition: 0.6s;
         transform-style: preserve-3d;
         }
-
         .front, .back {
         position: absolute;
         top: 0;
@@ -27,23 +29,21 @@
         }
     </style>
     <nav>
-        <nav class="navbar navbar-expand-md navbar-green bg-light">
             <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="navbar-toggler-icon">Levels: </span>
+                            </a>
+                    <li class="nav-item dropdown"></li>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="http://127.0.0.1:5500/Version%206/user44/level1.html">Level 1</a></li>
+                        <li><a class="dropdown-item" href="http://127.0.0.1:5500/Version%206/user44/level2.html">Level 2</a></li>
+                        <li><a class="dropdown-item" href="http://127.0.0.1:5500/Version%206/user44/level3.html">Level 3</a></li>
+                        <li><a class="dropdown-item" href="http://127.0.0.1:5500/Version%206/user44/level4.html">Level 4</a></li>                      
+                    </ul>
+                    </li> 
                 </button>
-
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav me-auto">
-        <div class="container-fluid">
-            <a class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">Levels</a>
-            <ul class="dropdown-menu show">
-                <li><a class="dropdown-item" href="#">Level 1</a></li>
-                <li><a class="dropdown-item" href="#">Level 2</a></li>
-                <li><a class="dropdown-item" href="#">Level 3</a></li>
-            </ul>
-        </div>
+            </div>
     </nav>
     <head>
         <h1> Hello Fellows!</h1>
@@ -53,11 +53,11 @@
             <div class="container">
                 <div class="flipper">
                     <div class="front"> 
-                    <p class="caption">Click Me</p>
+                    <img src="images/FellaHappy.png" style="width:250px;height:250px;">
                     </div>
                     <div class="back">
                         <a>
-                            <p class="caption">Clicked!</p>
+                            <img src="images/FellaSad.jpeg" style="width:250px;height:250px;">
                         </a>
                     </div>
                 </div> 
